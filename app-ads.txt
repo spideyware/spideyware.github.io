@@ -1,0 +1,10 @@
+# Spideyware AniBabel app-ads.txt
+# Official developer website: https://spideyware.github.io/
+# Ad networks use this file to verify authorized ad sellers and prevent ad fraud.
+# Paste your AppLovin MAX / Google AdMob publisher details below:
+#
+# AppLovin MAX Example:
+# applovin.com, 123456789, DIRECT, 0254cb5c60058e33
+#
+# Google AdMob Example:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
